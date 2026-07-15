@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-lg-8">
+    <div class="text-center mb-4">
+      <h1 class="h3 mb-2">Post a new item</h1>
+      <p class="text-muted">Share a product for sale or exchange with the community.</p>
+    </div>
+
+    {% if error %}
+    <div class="alert alert-danger rounded-4">{{ error }}</div>
+    {% endif %}
+
+    <form method="post" enctype="multipart/form-data" class="card shadow-sm border-0 rounded-4 p-4 p-md-5">
+      <div class="mb-3">
+        <label for="seller_name" class="form-label">Seller Name</label>
+        <input type="text" class="form-control" id="seller_name" name="seller_name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="contact_number" class="form-label">Contact Number</label>
+        <input type="text" class="form-control" id="contact_number" name="contact_number" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="item_title" class="form-label">Item Title</label>
+        <input type="text" class="form-control" id="item_title" name="item_title" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <textarea class="form-control" id="description" name="description" rows="4" required></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label for="price" class="form-label">Price</label>
+        <input type="number" step="0.01" min="0" class="form-control" id="price" name="price" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="image" class="form-label">Product Image</label>
+        <input type="file" class="form-control" id="image" name="image" accept="image/*">
+      </div>
+
+      <button type="submit" class="btn btn-primary px-4">Submit Item</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

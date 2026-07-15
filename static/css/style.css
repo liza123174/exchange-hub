@@ -1,0 +1,63 @@
+body {
+  background: linear-gradient(180deg, #f9f5ff 0%, #f3ebff 100%);
+  color: #2d1b69;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #6d28d9 0%, #8b5cf6 100%);
+}
+
+.navbar-brand,
+.nav-link {
+  color: #ffffff !important;
+}
+
+.nav-link:hover {
+  opacity: 0.9;
+}
+
+.hero {
+  background: linear-gradient(135deg, #efe7ff 0%, #f9f5ff 100%);
+  border: 1px solid #d8c6ff;
+}
+
+.hero-panel {
+  background: #ffffff;
+  border: 1px solid #e6dcff;
+}
+
+.btn-primary {
+  background-color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.btn-primary:hover {
+  background-color: #6d28d9;
+  border-color: #6d28d9;
+}
+
+.btn-outline-primary {
+  color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.btn-outline-primary:hover {
+  background-color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.card {
+  border: none;
+}
+
+.card-title {
+  min-height: 3rem;
+}
+
+.footer {
+  margin-top: auto;
+  background: #efe7ff;
+}

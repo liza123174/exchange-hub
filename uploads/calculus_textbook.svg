@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f5f3ff"/>
+  <rect x="210" y="120" width="380" height="360" rx="24" fill="#7c3aed"/>
+  <rect x="240" y="160" width="320" height="280" rx="16" fill="#ffffff"/>
+  <text x="400" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#4c1d95">Calculus</text>
+  <text x="400" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#6b7280">Textbook</text>
+  <circle cx="400" cy="420" r="40" fill="#ede9fe"/>
+  <path d="M380 420h40" stroke="#7c3aed" stroke-width="8" stroke-linecap="round"/>
+</svg>
